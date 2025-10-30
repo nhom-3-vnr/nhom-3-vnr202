@@ -14,8 +14,8 @@
 
     /* CARD */
     .card {
-      width: 150px;
-      height: 150px;
+      width: 100px;
+      height: 100px;
       perspective: 800px;
     }
     .card-inner {
@@ -41,7 +41,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2.5rem;
+      font-size: 1.8rem;
       color: #fff;
     }
     .card-back {
@@ -93,17 +93,17 @@
     }
     #all-images-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
-      max-width: 1400px;
-      margin: 2rem auto;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.2rem;
+      max-width: 1000px;
+      margin: 1.5rem auto;
     }
     #all-images-grid .image-item {
       text-align: center;
     }
     #all-images-grid img {
       width: 100%;
-      height: 250px;
+      height: 180px;
       object-fit: cover;
       border-radius: 0.5rem;
       box-shadow: 0 0 20px rgba(255,255,255,0.5);
@@ -115,9 +115,9 @@
       color: #e0e0e0;
     }
     #win-text {
-      font-size: 5rem;
+      font-size: 3.5rem;
       font-weight: bold;
-      margin-bottom: 30px;
+      margin-bottom: 20px;
       color: #00ffff;
       text-shadow: 0 0 30px #00ffff, 0 0 60px #ff00ff;
       animation: pulse 1.5s infinite alternate;
@@ -222,26 +222,26 @@
   </button>
 
   <div id="main-content" class="flex flex-col items-center" style="display: none;">
-    <h1 class="text-5xl font-bold mb-3 text-yellow-300 drop-shadow-lg text-center">🧠 Trò chơi Lật Thẻ Ghi Nhớ</h1>
-    <p class="text-lg text-gray-200 mb-6 text-center">Lật 2 thẻ giống nhau để xem mô tả ảnh!</p>
+    <h1 class="text-3xl font-bold mb-2 text-yellow-300 drop-shadow-lg text-center">🧠 Trò chơi Lật Thẻ Ghi Nhớ</h1>
+    <p class="text-base text-gray-200 mb-4 text-center">Lật 2 thẻ giống nhau để xem mô tả ảnh!</p>
 
-    <div class="flex flex-col md:flex-row gap-6 justify-center items-start w-full max-w-6xl">
-      <div id="game-board" class="grid grid-cols-5 gap-5 bg-gray-800 bg-opacity-80 p-6 rounded-lg shadow-lg mx-auto"></div>
+    <div class="flex flex-col md:flex-row gap-4 justify-center items-start w-full max-w-5xl">
+      <div id="game-board" class="grid grid-cols-5 gap-3 bg-gray-800 bg-opacity-80 p-4 rounded-lg shadow-lg mx-auto"></div>
 
       <div class="md:w-1/3 w-full text-center">
-        <div class="bg-gray-800 bg-opacity-80 rounded-lg p-4 shadow-lg">
-          <h2 class="text-xl font-semibold mb-3 text-blue-300">Mô tả ảnh</h2>
-          <img id="preview-img" src="" alt="" class="hidden rounded-lg mb-3 mx-auto">
-          <p id="description" class="text-gray-300">Chưa có gì để hiển thị.</p>
+        <div class="bg-gray-800 bg-opacity-80 rounded-lg p-3 shadow-lg">
+          <h2 class="text-lg font-semibold mb-2 text-blue-300">Mô tả ảnh</h2>
+          <img id="preview-img" src="" alt="" class="hidden rounded-lg mb-2 mx-auto max-w-full max-h-32">
+          <p id="description" class="text-gray-300 text-sm">Chưa có gì để hiển thị.</p>
         </div>
-        <div class="mt-6 bg-gray-800 bg-opacity-80 p-4 rounded-lg shadow-lg text-lg">
+        <div class="mt-4 bg-gray-800 bg-opacity-80 p-3 rounded-lg shadow-lg text-base">
           <div class="flex items-center justify-center">
             ⏱️ Thời gian còn lại: <span id="time" class="text-blue-400 font-bold ml-2">02:00</span>
             <span id="speaker-icon" title="Bật/Tắt nhạc">🔊</span>
           </div>
           <div>✅ Cặp đúng: <span id="score" class="text-green-400 font-bold">0</span>/10</div>
         </div>
-        <button id="restart" class="mt-6 bg-blue-600 hover:bg-blue-700 py-2 px-6 rounded-lg font-bold text-white shadow-md">Chơi lại</button>
+        <button id="restart" class="mt-4 bg-blue-600 hover:bg-blue-700 py-2 px-5 rounded-lg font-bold text-white shadow-md text-sm">Chơi lại</button>
       </div>
     </div>
   </div>
@@ -250,16 +250,16 @@
 
   <div id="final-display" class="flex">
     <div id="win-text">🎉 CHIẾN THẮNG 🎉</div>
-    <h2 class="text-3xl font-bold mb-4 text-yellow-300">Tất cả các hình ảnh lịch sử</h2>
+    <h2 class="text-2xl font-bold mb-3 text-yellow-300">Tất cả các hình ảnh lịch sử</h2>
     <div id="all-images-grid"></div>
-    <button id="play-again" class="mt-8 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg text-xl">Chơi lại</button>
+    <button id="play-again" class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow-lg text-lg">Chơi lại</button>
   </div>
 
   <div id="lose-popup" class="flex">
     <div class="content">
-      <h2 class="text-4xl font-bold text-red-400 mb-4">HẾT GIỜ!</h2>
-      <p class="text-lg mb-6">Rất tiếc, bạn chưa hoàn thành trò chơi.</p>
-      <button id="retry" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg text-xl">Chơi lại</button>
+      <h2 class="text-3xl font-bold text-red-400 mb-3">HẾT GIỜ!</h2>
+      <p class="text-base mb-5">Rất tiếc, bạn chưa hoàn thành trò chơi.</p>
+      <button id="retry" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow-lg text-lg">Chơi lại</button>
     </div>
   </div>
 
